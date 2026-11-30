@@ -32,6 +32,13 @@ credentials:
       name: DarkPool Intermediação de Ativos
       password: $2b$12$BgqDAA7Vte7EbMdySl/lj.OORlJ0TuJNcmARiIDVQhd/hz19X4jnO
       role: master
+    fred.aporema:
+      email: ''
+      failed_login_attempts: 0
+      logged_in: false
+      name: Fred (Aporema)
+      password: $2b$12$/az.A/vkU2aGqUwbcJOSPOW3HJPs7fINZYGpbmajeXiMAZFnG9vy2
+      role: user
     guilherme.padilha:
       email: ''
       failed_login_attempts: 0
